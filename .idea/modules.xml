@@ -52,6 +52,13 @@
       <module fileurl="file://$PROJECT_DIR$/week11/sample11-1/sample11-1.iml" filepath="$PROJECT_DIR$/week11/sample11-1/sample11-1.iml" />
       <module fileurl="file://$PROJECT_DIR$/week11/sample11-2/sample11-2.iml" filepath="$PROJECT_DIR$/week11/sample11-2/sample11-2.iml" />
       <module fileurl="file://$PROJECT_DIR$/week11/sample11-3/sample11-3.iml" filepath="$PROJECT_DIR$/week11/sample11-3/sample11-3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/sample12-1/sample12-1.iml" filepath="$PROJECT_DIR$/week12/sample12-1/sample12-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/sample12-2/sample12-2.iml" filepath="$PROJECT_DIR$/week12/sample12-2/sample12-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/sample12-3/sample12-3.iml" filepath="$PROJECT_DIR$/week12/sample12-3/sample12-3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/sample12-4/sample12-4.iml" filepath="$PROJECT_DIR$/week12/sample12-4/sample12-4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/sample12-5/sample12-5.iml" filepath="$PROJECT_DIR$/week12/sample12-5/sample12-5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/sample12-6/sample12-6.iml" filepath="$PROJECT_DIR$/week12/sample12-6/sample12-6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/sample12-7/sample12-7.iml" filepath="$PROJECT_DIR$/week12/sample12-7/sample12-7.iml" />
       <module fileurl="file://$PROJECT_DIR$/week6/sample6-1/sample6-1.iml" filepath="$PROJECT_DIR$/week6/sample6-1/sample6-1.iml" />
       <module fileurl="file://$PROJECT_DIR$/week6/sample6-2/sample6-2.iml" filepath="$PROJECT_DIR$/week6/sample6-2/sample6-2.iml" />
       <module fileurl="file://$PROJECT_DIR$/week6/sample6-3/sample6-3.iml" filepath="$PROJECT_DIR$/week6/sample6-3/sample6-3.iml" />
@@ -77,6 +84,7 @@
       <module fileurl="file://$PROJECT_DIR$/week1/week1.iml" filepath="$PROJECT_DIR$/week1/week1.iml" />
       <module fileurl="file://$PROJECT_DIR$/week10/week10.iml" filepath="$PROJECT_DIR$/week10/week10.iml" />
       <module fileurl="file://$PROJECT_DIR$/week11/week11.iml" filepath="$PROJECT_DIR$/week11/week11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week12/week12.iml" filepath="$PROJECT_DIR$/week12/week12.iml" />
       <module fileurl="file://$PROJECT_DIR$/week2/week2.iml" filepath="$PROJECT_DIR$/week2/week2.iml" />
       <module fileurl="file://$PROJECT_DIR$/week3/week3.iml" filepath="$PROJECT_DIR$/week3/week3.iml" />
       <module fileurl="file://$PROJECT_DIR$/week4/week4.iml" filepath="$PROJECT_DIR$/week4/week4.iml" />
